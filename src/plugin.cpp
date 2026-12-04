@@ -7,6 +7,7 @@
 #include <array>
 #include <chrono>
 #include <cstdint>
+#include <cstdio>
 #include <mutex>
 
 SOURCE2MOD_GLOBALVARS();
@@ -55,7 +56,7 @@ public:
         if (m_hookId == 0)
         {
             if (error && maxlen > 0)
-                snprintf(error, maxlen, "Could not register incoming client-message hook");
+                std::snprintf(error, maxlen, "Could not register incoming client-message hook");
             return false;
         }
 
