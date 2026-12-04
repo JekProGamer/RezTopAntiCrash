@@ -20,7 +20,7 @@ jobs:
           sudo apt-get install -y cmake ninja-build build-essential python3
 
       - name: Initialize SDK dependencies
-        run: python3 vendor/source2mod-sdk/tools/deps.py init
+        run: python3 vendor/source2mod-sdk/tools/deps.py init --s2sdk submodule
 
       - name: Configure
         run: cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
